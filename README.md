@@ -1,4 +1,4 @@
-# Mohammed Thariq E — Principal Solutions Architect portfolio
+# Mohammed Thariq E — Technical Architect portfolio
 
 Live site: https://tshapedarch2026.github.io/mohammed-thariq-e.github.io/
 
